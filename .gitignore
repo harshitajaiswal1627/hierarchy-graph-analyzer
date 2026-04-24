@@ -1,0 +1,10 @@
+# Dependencies
+node_modules/
+dist/
+build/
+
+# Environment variables
+.env
+
+# Misc
+.DS_Store
